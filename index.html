@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CardMatch: Juego de Memoria</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body class="min-h-screen p-4 flex flex-col items-center">
+
+    <header class="text-center my-6 sm:my-8 w-full max-w-6xl">
+        <h1 class="text-4xl font-extrabold text-white">Card<span class="text-green-400">Match</span></h1>
+        <p class="text-gray-400 mt-2">Juego de Memoria - Empareja todas las cartas.</p>
+        
+        <div class="mt-4 flex justify-center items-center space-x-6 text-white bg-gray-700 p-3 rounded-xl shadow-lg">
+            <div class="text-lg font-semibold">
+                Movimientos: <span id="moves-count" class="text-yellow-400">0</span>
+            </div>
+            <button id="restart-btn"
+                    class="p-2 px-4 bg-red-500 text-white font-bold rounded-lg hover:bg-red-600 transition duration-200 focus:outline-none focus:ring-4 focus:ring-red-500 focus:ring-opacity-50">
+                Reiniciar
+            </button>
+        </div>
+    </header>
+
+    
+    <main class="w-full max-w-6xl flex justify-center">
+        <section id="game-board" class="board w-full p-4 bg-gray-800 rounded-xl shadow-2xl"></section>
+    </main>
+    
+   
+    <div id="game-modal" class="modal fixed inset-0 flex items-center justify-center hidden">
+        <div class="bg-white p-8 rounded-xl shadow-2xl text-center max-w-sm">
+            <h2 class="text-3xl font-bold text-green-700 mb-4">¡Felicidades! 🎉</h2>
+            <p class="text-gray-700 mb-6 text-lg">Has completado el juego en <span id="final-moves" class="font-extrabold text-green-600">0</span> movimientos.</p>
+            <button id="play-again-btn"
+                    class="p-3 px-6 bg-green-500 text-white font-bold rounded-lg hover:bg-green-600 transition duration-200">
+                Jugar de Nuevo
+            </button>
+        </div>
+    </div>
+    
+   
+    <footer class="mt-10 p-4 w-full text-center text-gray-500 text-sm">
+        <p>Proyecto CardMatch. Desarrollado con HTML, CSS y JavaScript.</p>
+    </footer>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
